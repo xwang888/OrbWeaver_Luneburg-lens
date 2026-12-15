@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luneburg HFSS Design"
+  short_description: "Design and build full spherical or 1/8 Luneburg lenses in HFSS"
+  default_prompt: "Use $luneburg-hfss-design to design a complete spherical Luneburg lens for my frequency, layer count, and material."

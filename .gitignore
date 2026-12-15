@@ -1,0 +1,17 @@
+# Python and local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Generated simulation outputs
+work/
+outputs/
+*.aedt.lock
+*.aedtresults/
