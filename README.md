@@ -228,3 +228,9 @@ If you use **AutoLens** to model, design, or deploy a Luneburg lens in your rese
   year      = {2026}
 }
 ```
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
